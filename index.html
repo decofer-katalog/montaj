@@ -104,7 +104,7 @@ const T={
  en:{oy:'Play video · 2:51',soon:'The assembly video is coming here soon',site:'Assembly Guides',h:'Build your bed frame step by step',p:'Choose your product, then watch the assembly video or open the guide.',vid:'Watch the assembly video',pdf:'Open the assembly guide (PDF)',wait:'Video and guide coming soon',back:'All products',pt:'Assembly guide',pp:'Parts list and 7 assembly steps on 10 pages. Save it to your phone or print it.',sh:'Missing or faulty part?',sp:'Send us the part code from the guide and your model name, and we will help you as soon as possible.',tel:'Phone',em:'E-mail',cr:'© 2027 Decofer. All rights reserved.',ti:'Decofer Assembly Guides'}};
 const $=i=>document.getElementById(i),v=$('v');
 // ---- Sayac: GoatCounter hesap kodu (bos ise sayac kapali). Sonuclari yalniz hesap sahibi gorur, cerez yok.
-const SAYAC='';
+const SAYAC='decofer-montaj';
 function say(p,e){try{if(location.hash==='#sayma')localStorage.sayma=1;if(!SAYAC||localStorage.sayma)return}catch(x){if(!SAYAC)return}
  new Image().src='https://'+SAYAC+'.goatcounter.com/count?p='+encodeURIComponent(p)+(e?'&e=true':'')+'&t='+encodeURIComponent(document.title)+'&r='+encodeURIComponent(document.referrer)+'&s='+screen.width+'&rnd='+Math.random().toString(36).slice(2)}
 // ---- Video: basinca tam ekran baslar, tam ekrandan cikinca kapaga doner
