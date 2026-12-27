@@ -17,7 +17,7 @@ h1,h2,h3,p{margin:0}a{color:inherit}img,video{display:block;max-width:100%}
 .in{max-width:1180px;margin:0 auto;padding:0 20px}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:8px;border:1px solid var(--ink);background:#fff;font-weight:600;font-size:15px;line-height:1.25;text-decoration:none;text-align:center}
 .bt.d{background:var(--ink);color:#fff}.bt:hover{background:#efeeea}.bt.d:hover{background:#3a3936}
-a:focus-visible,iframe:focus-visible{outline:3px solid #2f6fb0;outline-offset:3px}
+a:focus-visible,video:focus-visible{outline:3px solid #2f6fb0;outline-offset:3px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -54,13 +54,13 @@ header{background:#fff;border-bottom:1px solid var(--line)}header .in{display:fl
 <style>
 #urun{padding:28px 0 0}.geri{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px}
 #urun h1{font-size:clamp(28px,3.8vw,42px);line-height:1.12;font-weight:700;margin:6px 0 8px}#urun .al{color:var(--mut);max-width:62ch}
-.vid{margin:24px 0 0;background:var(--stu);border-radius:12px;overflow:hidden}.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.yk{position:relative}.yk img{width:100%;aspect-ratio:16/9;object-fit:cover}.yk p{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:8px;padding:8px 14px;font-weight:600;font-size:15px}.vid.dik{max-width:460px;margin-inline:auto}
+.vid{margin:24px 0 0;background:var(--stu);border-radius:12px;overflow:hidden}.vid video{display:block;width:100%;aspect-ratio:16/9;background:#fff}.yk{position:relative}.yk img{width:100%;aspect-ratio:16/9;object-fit:cover}.yk p{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:8px;padding:8px 14px;font-weight:600;font-size:15px}.vid.dik{max-width:460px;margin-inline:auto}
 @media(max-width:600px){.vid,.vid.dik{margin-inline:-20px;border-radius:0;max-width:none}}
 .pdf{margin:20px 0 0;background:#fff;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:210px minmax(0,1fr);align-items:center}
 .pdf>a{background:var(--stu);align-self:stretch;display:grid;place-items:center;padding:16px}.pdf img{width:100%;box-shadow:0 4px 18px #0004}.pdf .b{padding:26px}.pdf h2{font-size:24px;line-height:1.2;margin-bottom:8px}.pdf p{max-width:56ch;margin-bottom:18px}
 @media(max-width:600px){.pdf{grid-template-columns:112px minmax(0,1fr)}.pdf>a{padding:10px}.pdf .b{padding:16px}.pdf h2{font-size:19px}.pdf p{font-size:15px;margin-bottom:14px}}
 .uy{margin-top:20px;font-size:15px;color:var(--mut)}
-.vid.dik iframe{aspect-ratio:9/16;max-height:84vh}
+.vid.dik video{aspect-ratio:9/16;max-height:84vh}
 </style>
 <main id="urun" hidden><div class="in">
 <a class="geri" id="geri" href="#tr">←&nbsp;<span data-t="back"></span></a>
@@ -89,9 +89,9 @@ const G=[
  {tr:'Ayrılabilir Metal Ranza',en:'Separable Metal Bunk Bed',i:'ranza'},
  {tr:'Metal Daybed',en:'Metal Daybed',i:'daybed'}];
 const K={'cift-kisilik':{
- // YouTube video kimlikleri (youtube.com/watch?v=KIMLIK). Bos olan dilde 'yakinda' yazisi gorunur.
- v:{tr:'',en:''},   // yatay 16:9
- d:{tr:'',en:''},   // telefon icin dikey 9:16
+ // Sitedeki video dosyalari (YouTube degil). Bos olan dilde 'yakinda' yazisi gorunur.
+ v:{tr:'a/cift-kisilik-tr-yatay.mp4',en:'a/cift-kisilik-en-yatay.mp4'},   // yatay 16:9
+ d:{tr:'a/cift-kisilik-tr-dikey.mp4',en:'a/cift-kisilik-en-dikey.mp4'},   // telefon icin dikey 9:16
  p:{tr:'a/cift-kisilik-montaj-kilavuzu.pdf',en:'a/double-bed-assembly-guide.pdf'},
  c:{tr:'a/kapak-tr.jpg',en:'a/kapak-en.jpg'},
  tr:{dt:'Çift Kişilik Metal Karyola Montaj Videosu',kn:'Tüm Decofer çift kişilik karyolaların (Smyrna, Karma, Agora) montajı aynı şekilde gerçekleştirilmektedir.',dp:'Tüm Decofer çift kişilik karyolaların montajı aynı şekilde gerçekleştirilmektedir. Videoda Agora modeli gösterilmektedir; Smyrna ve Karma modellerinde de aynı adımları izleyin.'},
@@ -111,7 +111,7 @@ function ciz(){
  if(u){
   const dik=!!u.d[l]&&(matchMedia('(max-width:600px)').matches||!u.v[l]),id=dik?u.d[l]:u.v[l];
   v.parentNode.classList.toggle('dik',dik);
-  if(v.dataset.id!==l+id){v.dataset.id=l+id;v.innerHTML=id?`<iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0&playsinline=1&hl=${l}" title="${t.dt}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<div class="yk"><img src="a/poster.jpg" alt=""><p>${t.soon}</p></div>`}
+  if(v.dataset.id!==l+id){v.dataset.id=l+id;v.innerHTML=id?`<video src="${id}" poster="a/poster${dik?'-dik':''}.jpg" controls playsinline preload="metadata" controlslist="nodownload" aria-label="${t.dt}"></video>`:`<div class="yk"><img src="a/poster.jpg" alt=""><p>${t.soon}</p></div>`}
   $('pb').href=$('pk').href=u.p[l];$('pi').src=u.c[l];
  }else{
   v.innerHTML='';v.dataset.id='';
