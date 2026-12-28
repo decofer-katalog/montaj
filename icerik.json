@@ -1,0 +1,613 @@
+{
+ "surum": 1,
+ "guncellendi": "2026-12-28",
+ "urunler": [
+  {
+   "id": "cift-kisilik",
+   "ad": "Çift Kişilik Metal Karyola",
+   "adEn": "Metal Double Bed Frame",
+   "kisa": "Çift kişilik",
+   "sure": "2:51",
+   "sayfa": 10,
+   "koli": [
+    "210 × 32 × 13 cm"
+   ],
+   "sayfaUrl": "https://montaj.decofer.com.tr/cift-kisilik",
+   "guncelleme": "2026-12-28",
+   "poster": "a/poster.jpg",
+   "kapak": {
+    "tr": "a/kapak-tr.jpg",
+    "en": "a/kapak-en.jpg"
+   },
+   "video": {
+    "tr": {
+     "yatay": "a/cift-kisilik-tr-yatay.mp4",
+     "dikey": "a/cift-kisilik-tr-dikey.mp4"
+    },
+    "en": {
+     "yatay": "a/cift-kisilik-en-yatay.mp4",
+     "dikey": "a/cift-kisilik-en-dikey.mp4"
+    }
+   },
+   "kilavuz": {
+    "tr": "a/cift-kisilik-montaj-kilavuzu.pdf",
+    "en": "a/double-bed-assembly-guide.pdf"
+   },
+   "baski": {
+    "tr": "b/cift-kisilik-kilavuz-baski-tr.pdf",
+    "en": "b/cift-kisilik-guide-print-en.pdf"
+   },
+   "hizli": {
+    "tr": "b/cift-kisilik-hizli-kilavuz-tr.pdf",
+    "en": "b/cift-kisilik-quick-guide-en.pdf"
+   },
+   "adimlar": [
+    "Başlık dekorunun montajı",
+    "Ayaklık dekorunun montajı",
+    "Yan desteklerin montajı",
+    "Destek ayaklarının montajı",
+    "Ayaklı lataların yerleştirilmesi",
+    "Deliksiz lataların yerleştirilmesi",
+    "Son sıkma"
+   ],
+   "parcalar": [
+    [
+     "A",
+     "Başlık Dekor",
+     1
+    ],
+    [
+     "B",
+     "Ayaklık Dekor",
+     1
+    ],
+    [
+     "C",
+     "Yan Destek",
+     2
+    ],
+    [
+     "D",
+     "Başlık Borusu Sol (Uzun)",
+     1
+    ],
+    [
+     "E",
+     "Başlık Borusu Sağ (Uzun)",
+     1
+    ],
+    [
+     "F",
+     "Ayak Borusu Sol (Kısa)",
+     1
+    ],
+    [
+     "G",
+     "Ayak Borusu Sağ (Kısa)",
+     1
+    ],
+    [
+     "H",
+     "Başlık Destek Profili",
+     1
+    ],
+    [
+     "I",
+     "Delikli Profil Lata",
+     4
+    ],
+    [
+     "J",
+     "Deliksiz Profil Lata",
+     6
+    ],
+    [
+     "K",
+     "Yatak Alt Destek Ayağı",
+     8
+    ],
+    [
+     "C1",
+     "M8 20 Civata (Kısa)",
+     18
+    ],
+    [
+     "C2",
+     "M8 30 Civata (Uzun)",
+     24
+    ],
+    [
+     "T1",
+     "Plastik Boru Tapası",
+     8
+    ],
+    [
+     "T2",
+     "Plastik Lata Tapası",
+     12
+    ],
+    [
+     "T3",
+     "Destek Ayağı Tapası",
+     8
+    ],
+    [
+     "",
+     "5 mm Alyan Anahtar",
+     1
+    ]
+   ],
+   "notlar": [
+    {
+     "tarih": "2026-12-28",
+     "metin": "Kılavuzlarda parça resimleri ortalandı; İngilizce metin ve videolarda \"box\" kullanıldı."
+    },
+    {
+     "tarih": "2026-12-27",
+     "metin": "Video ve kılavuzlar yayına alındı."
+    }
+   ],
+   "boyut": {
+    "a/cift-kisilik-tr-yatay.mp4": 16657416,
+    "a/cift-kisilik-tr-dikey.mp4": 17535939,
+    "a/cift-kisilik-en-yatay.mp4": 16543084,
+    "a/cift-kisilik-en-dikey.mp4": 17477807,
+    "a/cift-kisilik-montaj-kilavuzu.pdf": 3508492,
+    "a/double-bed-assembly-guide.pdf": 3495335,
+    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3490335,
+    "b/cift-kisilik-guide-print-en.pdf": 3479393,
+    "b/cift-kisilik-hizli-kilavuz-tr.pdf": 992381,
+    "b/cift-kisilik-quick-guide-en.pdf": 989586
+   }
+  },
+  {
+   "id": "ranza",
+   "ad": "Ayrılabilir Metal Ranza",
+   "adEn": "Separable Metal Bunk Bed",
+   "kisa": "Ranza",
+   "sure": "3:08",
+   "sayfa": 12,
+   "koli": [
+    "Koli 1: 210 × 32 × 13 cm",
+    "Koli 2: 135 × 45 × 14 cm"
+   ],
+   "sayfaUrl": "https://montaj.decofer.com.tr/ranza",
+   "guncelleme": "2026-12-28",
+   "poster": "a/poster-ranza.jpg",
+   "kapak": {
+    "tr": "a/kapak-ranza-tr.jpg",
+    "en": "a/kapak-ranza-en.jpg"
+   },
+   "video": {
+    "tr": {
+     "yatay": "a/ranza-tr-yatay.mp4",
+     "dikey": "a/ranza-tr-dikey.mp4"
+    },
+    "en": {
+     "yatay": "a/ranza-en-yatay.mp4",
+     "dikey": "a/ranza-en-dikey.mp4"
+    }
+   },
+   "kilavuz": {
+    "tr": "a/ranza-montaj-kilavuzu.pdf",
+    "en": "a/bunk-bed-assembly-guide.pdf"
+   },
+   "baski": {
+    "tr": "b/ranza-kilavuz-baski-tr.pdf",
+    "en": "b/ranza-guide-print-en.pdf"
+   },
+   "hizli": {
+    "tr": "b/ranza-hizli-kilavuz-tr.pdf",
+    "en": "b/ranza-quick-guide-en.pdf"
+   },
+   "adimlar": [
+    "Alt kat dekorlarının montajı",
+    "Alt kat yan desteklerinin montajı",
+    "Alt kat latalarının montajı",
+    "Üst kat karyolanın kurulumu",
+    "Üst katın yerleştirilmesi",
+    "Merdivenin yerleştirilmesi",
+    "Bariyerin montajı",
+    "Ayrı karyola olarak kullanım (isteğe bağlı)"
+   ],
+   "parcalar": [
+    [
+     "C",
+     "Yan Destek",
+     4
+    ],
+    [
+     "L",
+     "Ranza Dekor",
+     4
+    ],
+    [
+     "M",
+     "Alt Kat Köşe Borusu Sol",
+     2
+    ],
+    [
+     "N",
+     "Alt Kat Köşe Borusu Sağ",
+     2
+    ],
+    [
+     "P",
+     "Üst Kat Köşe Borusu Sol",
+     2
+    ],
+    [
+     "R",
+     "Üst Kat Köşe Borusu Sağ",
+     2
+    ],
+    [
+     "S",
+     "Delikli Profil Lata",
+     8
+    ],
+    [
+     "U",
+     "Deliksiz Profil Lata",
+     12
+    ],
+    [
+     "V",
+     "Merdiven",
+     1
+    ],
+    [
+     "Y",
+     "Bariyer",
+     1
+    ],
+    [
+     "C1",
+     "M8 20 Civata (Kısa)",
+     32
+    ],
+    [
+     "C2",
+     "M8 30 Civata (Uzun)",
+     18
+    ],
+    [
+     "T1",
+     "Plastik Boru Tapası",
+     16
+    ],
+    [
+     "T2",
+     "Plastik Lata Tapası",
+     24
+    ],
+    [
+     "T4",
+     "Plastik Ranza Ara Bağlantısı",
+     4
+    ],
+    [
+     "T5",
+     "Merdiven ve Bariyer Koruma Plastiği",
+     6
+    ],
+    [
+     "",
+     "5 mm Alyan Anahtar",
+     1
+    ]
+   ],
+   "notlar": [
+    {
+     "tarih": "2026-12-28",
+     "metin": "Videolara 13 yakın çekim dairesi eklendi; koliler açıldığında içi dolu görünüyor."
+    },
+    {
+     "tarih": "2026-12-28",
+     "metin": "Video ve kılavuzlar yayına alındı."
+    }
+   ],
+   "boyut": {
+    "a/ranza-tr-yatay.mp4": 18700026,
+    "a/ranza-tr-dikey.mp4": 20293847,
+    "a/ranza-en-yatay.mp4": 18662520,
+    "a/ranza-en-dikey.mp4": 20204476,
+    "a/ranza-montaj-kilavuzu.pdf": 4865727,
+    "a/bunk-bed-assembly-guide.pdf": 4851335,
+    "b/ranza-kilavuz-baski-tr.pdf": 4877642,
+    "b/ranza-guide-print-en.pdf": 4862908,
+    "b/ranza-hizli-kilavuz-tr.pdf": 919746,
+    "b/ranza-quick-guide-en.pdf": 920953
+   }
+  },
+  {
+   "id": "tek-kisilik",
+   "ad": "Tek Kişilik Metal Karyola",
+   "adEn": "Metal Single Bed Frame",
+   "kisa": "Tek kişilik",
+   "sure": "2:08",
+   "sayfa": 8,
+   "koli": [
+    "210 × 32 × 13 cm"
+   ],
+   "sayfaUrl": "https://montaj.decofer.com.tr/tek-kisilik",
+   "guncelleme": "2026-12-28",
+   "poster": "a/poster-tek.jpg",
+   "kapak": {
+    "tr": "a/kapak-tek-tr.jpg",
+    "en": "a/kapak-tek-en.jpg"
+   },
+   "video": {
+    "tr": {
+     "yatay": "a/tek-kisilik-tr-yatay.mp4",
+     "dikey": "a/tek-kisilik-tr-dikey.mp4"
+    },
+    "en": {
+     "yatay": "a/tek-kisilik-en-yatay.mp4",
+     "dikey": "a/tek-kisilik-en-dikey.mp4"
+    }
+   },
+   "kilavuz": {
+    "tr": "a/tek-kisilik-montaj-kilavuzu.pdf",
+    "en": "a/single-bed-assembly-guide.pdf"
+   },
+   "baski": {
+    "tr": "b/tek-kisilik-kilavuz-baski-tr.pdf",
+    "en": "b/tek-kisilik-guide-print-en.pdf"
+   },
+   "hizli": {
+    "tr": "b/tek-kisilik-hizli-kilavuz-tr.pdf",
+    "en": "b/tek-kisilik-quick-guide-en.pdf"
+   },
+   "adimlar": [
+    "Başlık dekorunun montajı",
+    "Ayaklık dekorunun montajı",
+    "Yan desteklerin montajı",
+    "Delikli lataların yerleştirilmesi",
+    "Deliksiz lataların yerleştirilmesi",
+    "Son sıkma"
+   ],
+   "parcalar": [
+    [
+     "A",
+     "Başlık Dekor",
+     1
+    ],
+    [
+     "B",
+     "Ayaklık Dekor",
+     1
+    ],
+    [
+     "C",
+     "Yan Destek",
+     2
+    ],
+    [
+     "D",
+     "Başlık Borusu Sol (Uzun)",
+     1
+    ],
+    [
+     "E",
+     "Başlık Borusu Sağ (Uzun)",
+     1
+    ],
+    [
+     "F",
+     "Ayak Borusu Sol (Kısa)",
+     1
+    ],
+    [
+     "G",
+     "Ayak Borusu Sağ (Kısa)",
+     1
+    ],
+    [
+     "H",
+     "Başlık Destek Profili",
+     1
+    ],
+    [
+     "S",
+     "Delikli Profil Lata",
+     4
+    ],
+    [
+     "U",
+     "Deliksiz Profil Lata",
+     6
+    ],
+    [
+     "C1",
+     "M8 20 Civata (Kısa)",
+     18
+    ],
+    [
+     "C2",
+     "M8 30 Civata (Uzun)",
+     8
+    ],
+    [
+     "T1",
+     "Plastik Boru Tapası",
+     8
+    ],
+    [
+     "T2",
+     "Plastik Lata Tapası",
+     12
+    ],
+    [
+     "",
+     "5 mm Alyan Anahtar",
+     1
+    ]
+   ],
+   "notlar": [
+    {
+     "tarih": "2026-12-28",
+     "metin": "Kılavuzlarda parça kodları A–H oldu, sonu 90 ile biten kodlar kalktı."
+    },
+    {
+     "tarih": "2026-12-28",
+     "metin": "Videolara 8 yakın çekim dairesi eklendi; koli açıldığında içi dolu görünüyor."
+    },
+    {
+     "tarih": "2026-12-28",
+     "metin": "Video ve kılavuzlar yayına alındı."
+    }
+   ],
+   "boyut": {
+    "a/tek-kisilik-tr-yatay.mp4": 10599625,
+    "a/tek-kisilik-tr-dikey.mp4": 10881123,
+    "a/tek-kisilik-en-yatay.mp4": 10550335,
+    "a/tek-kisilik-en-dikey.mp4": 10817578,
+    "a/tek-kisilik-montaj-kilavuzu.pdf": 2303014,
+    "a/single-bed-assembly-guide.pdf": 2291653,
+    "b/tek-kisilik-kilavuz-baski-tr.pdf": 2312845,
+    "b/tek-kisilik-guide-print-en.pdf": 2301103,
+    "b/tek-kisilik-hizli-kilavuz-tr.pdf": 921274,
+    "b/tek-kisilik-quick-guide-en.pdf": 918072
+   }
+  },
+  {
+   "id": "daybed",
+   "ad": "Metal Daybed",
+   "adEn": "Metal Daybed",
+   "kisa": "Daybed",
+   "sure": "2:12",
+   "sayfa": 8,
+   "koli": [
+    "210 × 32 × 13 cm"
+   ],
+   "sayfaUrl": "https://montaj.decofer.com.tr/daybed",
+   "guncelleme": "2026-12-28",
+   "poster": "a/poster-daybed.jpg",
+   "kapak": {
+    "tr": "a/kapak-daybed-tr.jpg",
+    "en": "a/kapak-daybed-en.jpg"
+   },
+   "video": {
+    "tr": {
+     "yatay": "a/daybed-tr-yatay.mp4",
+     "dikey": "a/daybed-tr-dikey.mp4"
+    },
+    "en": {
+     "yatay": "a/daybed-en-yatay.mp4",
+     "dikey": "a/daybed-en-dikey.mp4"
+    }
+   },
+   "kilavuz": {
+    "tr": "a/daybed-montaj-kilavuzu.pdf",
+    "en": "a/daybed-assembly-guide.pdf"
+   },
+   "baski": {
+    "tr": "b/daybed-kilavuz-baski-tr.pdf",
+    "en": "b/daybed-guide-print-en.pdf"
+   },
+   "hizli": {
+    "tr": "b/daybed-hizli-kilavuz-tr.pdf",
+    "en": "b/daybed-quick-guide-en.pdf"
+   },
+   "adimlar": [
+    "Sol yan dekorun montajı",
+    "Sağ yan dekorun montajı",
+    "Yan destekler ve arka dekor (birlikte)",
+    "Delikli lataların yerleştirilmesi",
+    "Deliksiz lataların yerleştirilmesi",
+    "Son sıkma"
+   ],
+   "parcalar": [
+    [
+     "DB1",
+     "Arka Dekor",
+     1
+    ],
+    [
+     "DB2",
+     "Yan Dekor",
+     2
+    ],
+    [
+     "DB3",
+     "Arka Dikme Sol",
+     1
+    ],
+    [
+     "DB4",
+     "Arka Dikme Sağ",
+     1
+    ],
+    [
+     "DB5",
+     "Ön Dikme Sol",
+     1
+    ],
+    [
+     "DB6",
+     "Ön Dikme Sağ",
+     1
+    ],
+    [
+     "C",
+     "Yan Destek",
+     2
+    ],
+    [
+     "S",
+     "Delikli Profil Lata",
+     4
+    ],
+    [
+     "U",
+     "Deliksiz Profil Lata",
+     6
+    ],
+    [
+     "C1",
+     "M8 20 Civata (Kısa)",
+     20
+    ],
+    [
+     "C2",
+     "M8 30 Civata (Uzun)",
+     8
+    ],
+    [
+     "T1",
+     "Plastik Boru Tapası",
+     8
+    ],
+    [
+     "T2",
+     "Plastik Lata Tapası",
+     12
+    ],
+    [
+     "",
+     "5 mm Alyan Anahtar",
+     1
+    ]
+   ],
+   "notlar": [
+    {
+     "tarih": "2026-12-28",
+     "metin": "Video ve kılavuzlar yayına alındı."
+    }
+   ],
+   "boyut": {
+    "a/daybed-tr-yatay.mp4": 12622133,
+    "a/daybed-tr-dikey.mp4": 13205660,
+    "a/daybed-en-yatay.mp4": 12542660,
+    "a/daybed-en-dikey.mp4": 13126682,
+    "a/daybed-montaj-kilavuzu.pdf": 2685204,
+    "a/daybed-assembly-guide.pdf": 2677445,
+    "b/daybed-kilavuz-baski-tr.pdf": 2695051,
+    "b/daybed-guide-print-en.pdf": 2686788,
+    "b/daybed-hizli-kilavuz-tr.pdf": 973796,
+    "b/daybed-quick-guide-en.pdf": 971138
+   }
+  }
+ ]
+}
