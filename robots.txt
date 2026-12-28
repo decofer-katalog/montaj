@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /b/
+Disallow: /icerik.json
+
+Sitemap: https://montaj.decofer.com.tr/sitemap.xml
