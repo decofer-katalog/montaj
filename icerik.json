@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-12-28",
+ "guncellendi": "2026-12-29",
  "urunler": [
   {
    "id": "cift-kisilik",
@@ -13,7 +13,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/cift-kisilik",
-   "guncelleme": "2026-12-28",
+   "guncelleme": "2026-12-29",
    "poster": "a/poster-cift.jpg",
    "kapak": {
     "tr": "a/kapak-tr.jpg",
@@ -139,6 +139,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2026-12-29",
+     "metin": "Hızlı kılavuz katlanan A5 kitapçık oldu; kılavuzlara \"Kare delikler aynı yöne\" ve braket yönü (içe ve yukarı) uyarıları eklendi."
+    },
+    {
      "tarih": "2026-12-28",
      "metin": "Kılavuzlarda parça resimleri ortalandı; İngilizce metin ve videolarda \"box\" kullanıldı."
     },
@@ -152,12 +156,12 @@
     "a/cift-kisilik-tr-dikey.mp4": 17535939,
     "a/cift-kisilik-en-yatay.mp4": 16543084,
     "a/cift-kisilik-en-dikey.mp4": 17477807,
-    "a/cift-kisilik-montaj-kilavuzu.pdf": 3508492,
-    "a/double-bed-assembly-guide.pdf": 3495335,
-    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3490335,
-    "b/cift-kisilik-guide-print-en.pdf": 3479393,
-    "b/cift-kisilik-hizli-kilavuz-tr.pdf": 992381,
-    "b/cift-kisilik-quick-guide-en.pdf": 989586
+    "a/cift-kisilik-montaj-kilavuzu.pdf": 3756087,
+    "a/double-bed-assembly-guide.pdf": 3690728,
+    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3718051,
+    "b/cift-kisilik-guide-print-en.pdf": 3654773,
+    "b/cift-kisilik-hizli-kilavuz-tr.pdf": 1082124,
+    "b/cift-kisilik-quick-guide-en.pdf": 1079748
    }
   },
   {
@@ -172,7 +176,7 @@
     "Koli 2: 135 × 45 × 14 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/ranza",
-   "guncelleme": "2026-12-28",
+   "guncelleme": "2026-12-29",
    "poster": "a/poster-ranza.jpg",
    "kapak": {
     "tr": "a/kapak-ranza-tr.jpg",
@@ -299,6 +303,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2026-12-29",
+     "metin": "Hızlı kılavuz katlanan A5 kitapçık oldu; kılavuzlara \"Kare delikler aynı yöne\" ve braket yönü (içe ve yukarı) uyarıları eklendi."
+    },
+    {
      "tarih": "2026-12-28",
      "metin": "Videolara 13 yakın çekim dairesi eklendi; koliler açıldığında içi dolu görünüyor."
     },
@@ -309,15 +317,15 @@
    ],
    "boyut": {
     "a/ranza-tr-yatay.mp4": 18700026,
-    "a/ranza-tr-dikey.mp4": 20293847,
+    "a/ranza-tr-dikey.mp4": 20295644,
     "a/ranza-en-yatay.mp4": 18662520,
-    "a/ranza-en-dikey.mp4": 20204476,
-    "a/ranza-montaj-kilavuzu.pdf": 4865727,
-    "a/bunk-bed-assembly-guide.pdf": 4851335,
-    "b/ranza-kilavuz-baski-tr.pdf": 4877642,
-    "b/ranza-guide-print-en.pdf": 4862908,
-    "b/ranza-hizli-kilavuz-tr.pdf": 919746,
-    "b/ranza-quick-guide-en.pdf": 920953
+    "a/ranza-en-dikey.mp4": 20203609,
+    "a/ranza-montaj-kilavuzu.pdf": 5104301,
+    "a/bunk-bed-assembly-guide.pdf": 5038373,
+    "b/ranza-kilavuz-baski-tr.pdf": 5116249,
+    "b/ranza-guide-print-en.pdf": 5049947,
+    "b/ranza-hizli-kilavuz-tr.pdf": 1026446,
+    "b/ranza-quick-guide-en.pdf": 1021292
    }
   },
   {
@@ -331,7 +339,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/tek-kisilik",
-   "guncelleme": "2026-12-28",
+   "guncelleme": "2026-12-29",
    "poster": "a/poster-tek.jpg",
    "kapak": {
     "tr": "a/kapak-tek-tr.jpg",
@@ -446,6 +454,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2026-12-29",
+     "metin": "Hızlı kılavuz katlanan A5 kitapçık oldu; kılavuzlara \"Kare delikler aynı yöne\" ve braket yönü (içe ve yukarı) uyarıları eklendi."
+    },
+    {
      "tarih": "2026-12-28",
      "metin": "Kılavuzlarda parça kodları A–H oldu, sonu 90 ile biten kodlar kalktı."
     },
@@ -463,12 +475,12 @@
     "a/tek-kisilik-tr-dikey.mp4": 10881123,
     "a/tek-kisilik-en-yatay.mp4": 10550335,
     "a/tek-kisilik-en-dikey.mp4": 10817578,
-    "a/tek-kisilik-montaj-kilavuzu.pdf": 2303014,
-    "a/single-bed-assembly-guide.pdf": 2291653,
-    "b/tek-kisilik-kilavuz-baski-tr.pdf": 2312845,
-    "b/tek-kisilik-guide-print-en.pdf": 2301103,
-    "b/tek-kisilik-hizli-kilavuz-tr.pdf": 921274,
-    "b/tek-kisilik-quick-guide-en.pdf": 918072
+    "a/tek-kisilik-montaj-kilavuzu.pdf": 2531249,
+    "a/single-bed-assembly-guide.pdf": 2468093,
+    "b/tek-kisilik-kilavuz-baski-tr.pdf": 2541106,
+    "b/tek-kisilik-guide-print-en.pdf": 2477575,
+    "b/tek-kisilik-hizli-kilavuz-tr.pdf": 963350,
+    "b/tek-kisilik-quick-guide-en.pdf": 956000
    }
   },
   {
@@ -482,7 +494,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/daybed",
-   "guncelleme": "2026-12-28",
+   "guncelleme": "2026-12-29",
    "poster": "a/poster-daybed.jpg",
    "kapak": {
     "tr": "a/kapak-daybed-tr.jpg",
@@ -592,6 +604,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2026-12-29",
+     "metin": "Hızlı kılavuz katlanan A5 kitapçık oldu; kılavuzlara \"Kare delikler aynı yöne\" ve braket yönü (içe ve yukarı) uyarıları eklendi."
+    },
+    {
      "tarih": "2026-12-28",
      "metin": "Video ve kılavuzlar yayına alındı."
     }
@@ -601,12 +617,12 @@
     "a/daybed-tr-dikey.mp4": 13205660,
     "a/daybed-en-yatay.mp4": 12542660,
     "a/daybed-en-dikey.mp4": 13126682,
-    "a/daybed-montaj-kilavuzu.pdf": 2685204,
-    "a/daybed-assembly-guide.pdf": 2677445,
-    "b/daybed-kilavuz-baski-tr.pdf": 2695051,
-    "b/daybed-guide-print-en.pdf": 2686788,
-    "b/daybed-hizli-kilavuz-tr.pdf": 973796,
-    "b/daybed-quick-guide-en.pdf": 971138
+    "a/daybed-montaj-kilavuzu.pdf": 2931776,
+    "a/daybed-assembly-guide.pdf": 2872377,
+    "b/daybed-kilavuz-baski-tr.pdf": 2941580,
+    "b/daybed-guide-print-en.pdf": 2881687,
+    "b/daybed-hizli-kilavuz-tr.pdf": 1017214,
+    "b/daybed-quick-guide-en.pdf": 1009069
    }
   }
  ]
