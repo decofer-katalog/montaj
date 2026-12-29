@@ -41,6 +41,7 @@
     "tr": "b/cift-kisilik-hizli-kilavuz-tr.pdf",
     "en": "b/cift-kisilik-quick-guide-en.pdf"
    },
+   "paket": "b/cift-kisilik-koli-kontrol-listesi.pdf",
    "adimlar": [
     "Başlık dekorunun montajı",
     "Ayaklık dekorunun montajı",
@@ -156,12 +157,13 @@
     "a/cift-kisilik-tr-dikey.mp4": 17535939,
     "a/cift-kisilik-en-yatay.mp4": 16543084,
     "a/cift-kisilik-en-dikey.mp4": 17477807,
-    "a/cift-kisilik-montaj-kilavuzu.pdf": 3756087,
-    "a/double-bed-assembly-guide.pdf": 3690728,
-    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3718051,
-    "b/cift-kisilik-guide-print-en.pdf": 3654773,
+    "a/cift-kisilik-montaj-kilavuzu.pdf": 3755273,
+    "a/double-bed-assembly-guide.pdf": 3688642,
+    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3717390,
+    "b/cift-kisilik-guide-print-en.pdf": 3654688,
     "b/cift-kisilik-hizli-kilavuz-tr.pdf": 1082124,
-    "b/cift-kisilik-quick-guide-en.pdf": 1079748
+    "b/cift-kisilik-quick-guide-en.pdf": 1079748,
+    "b/cift-kisilik-koli-kontrol-listesi.pdf": 388025
    }
   },
   {
@@ -204,6 +206,7 @@
     "tr": "b/ranza-hizli-kilavuz-tr.pdf",
     "en": "b/ranza-quick-guide-en.pdf"
    },
+   "paket": "b/ranza-koli-kontrol-listesi.pdf",
    "adimlar": [
     "Alt kat dekorlarının montajı",
     "Alt kat yan desteklerinin montajı",
@@ -325,7 +328,8 @@
     "b/ranza-kilavuz-baski-tr.pdf": 5116249,
     "b/ranza-guide-print-en.pdf": 5049947,
     "b/ranza-hizli-kilavuz-tr.pdf": 1026446,
-    "b/ranza-quick-guide-en.pdf": 1021292
+    "b/ranza-quick-guide-en.pdf": 1021292,
+    "b/ranza-koli-kontrol-listesi.pdf": 412482
    }
   },
   {
@@ -367,6 +371,7 @@
     "tr": "b/tek-kisilik-hizli-kilavuz-tr.pdf",
     "en": "b/tek-kisilik-quick-guide-en.pdf"
    },
+   "paket": "b/tek-kisilik-koli-kontrol-listesi.pdf",
    "adimlar": [
     "Başlık dekorunun montajı",
     "Ayaklık dekorunun montajı",
@@ -480,7 +485,8 @@
     "b/tek-kisilik-kilavuz-baski-tr.pdf": 2541106,
     "b/tek-kisilik-guide-print-en.pdf": 2477575,
     "b/tek-kisilik-hizli-kilavuz-tr.pdf": 963350,
-    "b/tek-kisilik-quick-guide-en.pdf": 956000
+    "b/tek-kisilik-quick-guide-en.pdf": 956000,
+    "b/tek-kisilik-koli-kontrol-listesi.pdf": 351301
    }
   },
   {
@@ -522,6 +528,7 @@
     "tr": "b/daybed-hizli-kilavuz-tr.pdf",
     "en": "b/daybed-quick-guide-en.pdf"
    },
+   "paket": "b/daybed-koli-kontrol-listesi.pdf",
    "adimlar": [
     "Sol yan dekorun montajı",
     "Sağ yan dekorun montajı",
@@ -622,7 +629,8 @@
     "b/daybed-kilavuz-baski-tr.pdf": 2941580,
     "b/daybed-guide-print-en.pdf": 2881687,
     "b/daybed-hizli-kilavuz-tr.pdf": 1017214,
-    "b/daybed-quick-guide-en.pdf": 1009069
+    "b/daybed-quick-guide-en.pdf": 1009069,
+    "b/daybed-koli-kontrol-listesi.pdf": 367240
    }
   }
  ]
