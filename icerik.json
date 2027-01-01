@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-12-30",
+ "guncellendi": "2027-01-02",
  "urunler": [
   {
    "id": "cift-kisilik",
@@ -13,7 +13,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/cift-kisilik",
-   "guncelleme": "2026-12-30",
+   "guncelleme": "2027-01-02",
    "poster": "a/poster-cift.jpg",
    "kapak": {
     "tr": "a/kapak-tr.jpg",
@@ -140,6 +140,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2027-01-02",
+     "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
+    },
+    {
      "tarih": "2026-12-30",
      "metin": "Hızlı Montaj Kılavuzu adı Montaj Kılavuzu oldu (İngilizcesi Assembly Guide)."
     },
@@ -161,12 +165,12 @@
     "a/cift-kisilik-tr-dikey.mp4": 17535939,
     "a/cift-kisilik-en-yatay.mp4": 16543084,
     "a/cift-kisilik-en-dikey.mp4": 17477807,
-    "a/cift-kisilik-montaj-kilavuzu.pdf": 3755273,
-    "a/double-bed-assembly-guide.pdf": 3688642,
-    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3717390,
-    "b/cift-kisilik-guide-print-en.pdf": 3654688,
-    "b/cift-kisilik-montaj-kilavuzu-a5-tr.pdf": 1081467,
-    "b/cift-kisilik-assembly-guide-a5-en.pdf": 1078890,
+    "a/cift-kisilik-montaj-kilavuzu.pdf": 3790573,
+    "a/double-bed-assembly-guide.pdf": 3724758,
+    "b/cift-kisilik-kilavuz-baski-tr.pdf": 3755893,
+    "b/cift-kisilik-guide-print-en.pdf": 3693799,
+    "b/cift-kisilik-montaj-kilavuzu-a5-tr.pdf": 1122910,
+    "b/cift-kisilik-assembly-guide-a5-en.pdf": 1120501,
     "b/cift-kisilik-koli-kontrol-listesi.pdf": 387406
    }
   },
@@ -182,7 +186,7 @@
     "Koli 2: 135 × 45 × 14 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/ranza",
-   "guncelleme": "2026-12-30",
+   "guncelleme": "2027-01-02",
    "poster": "a/poster-ranza.jpg",
    "kapak": {
     "tr": "a/kapak-ranza-tr.jpg",
@@ -310,6 +314,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2027-01-02",
+     "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
+    },
+    {
      "tarih": "2026-12-30",
      "metin": "Hızlı Montaj Kılavuzu adı Montaj Kılavuzu oldu (İngilizcesi Assembly Guide)."
     },
@@ -331,12 +339,12 @@
     "a/ranza-tr-dikey.mp4": 20295644,
     "a/ranza-en-yatay.mp4": 18662520,
     "a/ranza-en-dikey.mp4": 20203609,
-    "a/ranza-montaj-kilavuzu.pdf": 5104301,
-    "a/bunk-bed-assembly-guide.pdf": 5038373,
-    "b/ranza-kilavuz-baski-tr.pdf": 5116249,
-    "b/ranza-guide-print-en.pdf": 5049947,
-    "b/ranza-montaj-kilavuzu-a5-tr.pdf": 1025785,
-    "b/ranza-assembly-guide-a5-en.pdf": 1020436,
+    "a/ranza-montaj-kilavuzu.pdf": 5138659,
+    "a/bunk-bed-assembly-guide.pdf": 5073599,
+    "b/ranza-kilavuz-baski-tr.pdf": 5150481,
+    "b/ranza-guide-print-en.pdf": 5085078,
+    "b/ranza-montaj-kilavuzu-a5-tr.pdf": 1067185,
+    "b/ranza-assembly-guide-a5-en.pdf": 1062151,
     "b/ranza-koli-kontrol-listesi.pdf": 411830
    }
   },
@@ -351,7 +359,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/tek-kisilik",
-   "guncelleme": "2026-12-30",
+   "guncelleme": "2027-01-02",
    "poster": "a/poster-tek.jpg",
    "kapak": {
     "tr": "a/kapak-tek-tr.jpg",
@@ -467,6 +475,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2027-01-02",
+     "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
+    },
+    {
      "tarih": "2026-12-30",
      "metin": "Hızlı Montaj Kılavuzu adı Montaj Kılavuzu oldu (İngilizcesi Assembly Guide)."
     },
@@ -492,12 +504,12 @@
     "a/tek-kisilik-tr-dikey.mp4": 10881123,
     "a/tek-kisilik-en-yatay.mp4": 10550335,
     "a/tek-kisilik-en-dikey.mp4": 10817578,
-    "a/tek-kisilik-montaj-kilavuzu.pdf": 2531249,
-    "a/single-bed-assembly-guide.pdf": 2468093,
-    "b/tek-kisilik-kilavuz-baski-tr.pdf": 2541106,
-    "b/tek-kisilik-guide-print-en.pdf": 2477575,
-    "b/tek-kisilik-montaj-kilavuzu-a5-tr.pdf": 962696,
-    "b/tek-kisilik-assembly-guide-a5-en.pdf": 955140,
+    "a/tek-kisilik-montaj-kilavuzu.pdf": 2567444,
+    "a/single-bed-assembly-guide.pdf": 2504999,
+    "b/tek-kisilik-kilavuz-baski-tr.pdf": 2577184,
+    "b/tek-kisilik-guide-print-en.pdf": 2514332,
+    "b/tek-kisilik-montaj-kilavuzu-a5-tr.pdf": 1004195,
+    "b/tek-kisilik-assembly-guide-a5-en.pdf": 996889,
     "b/tek-kisilik-koli-kontrol-listesi.pdf": 350614
    }
   },
@@ -512,7 +524,7 @@
     "210 × 32 × 13 cm"
    ],
    "sayfaUrl": "https://montaj.decofer.com.tr/daybed",
-   "guncelleme": "2026-12-30",
+   "guncelleme": "2027-01-02",
    "poster": "a/poster-daybed.jpg",
    "kapak": {
     "tr": "a/kapak-daybed-tr.jpg",
@@ -623,6 +635,10 @@
    ],
    "notlar": [
     {
+     "tarih": "2027-01-02",
+     "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
+    },
+    {
      "tarih": "2026-12-30",
      "metin": "Hızlı Montaj Kılavuzu adı Montaj Kılavuzu oldu (İngilizcesi Assembly Guide)."
     },
@@ -640,12 +656,12 @@
     "a/daybed-tr-dikey.mp4": 13205660,
     "a/daybed-en-yatay.mp4": 12542660,
     "a/daybed-en-dikey.mp4": 13126682,
-    "a/daybed-montaj-kilavuzu.pdf": 2931776,
-    "a/daybed-assembly-guide.pdf": 2872377,
-    "b/daybed-kilavuz-baski-tr.pdf": 2941580,
-    "b/daybed-guide-print-en.pdf": 2881687,
-    "b/daybed-montaj-kilavuzu-a5-tr.pdf": 1016560,
-    "b/daybed-assembly-guide-a5-en.pdf": 1008211,
+    "a/daybed-montaj-kilavuzu.pdf": 2968479,
+    "a/daybed-assembly-guide.pdf": 2909588,
+    "b/daybed-kilavuz-baski-tr.pdf": 2978166,
+    "b/daybed-guide-print-en.pdf": 2918749,
+    "b/daybed-montaj-kilavuzu-a5-tr.pdf": 1058078,
+    "b/daybed-assembly-guide-a5-en.pdf": 1049985,
     "b/daybed-koli-kontrol-listesi.pdf": 366566
    }
   }
