@@ -319,6 +319,10 @@
    "notlar": [
     {
      "tarih": "2027-01-02",
+     "metin": "Videolar yenilendi: \"Kare delikler aynı yöne\" uyarısı, deliklerin öne baktığı açı ve daha büyük parçalar (yatay, dikey, Türkçe, İngilizce)."
+    },
+    {
+     "tarih": "2027-01-02",
      "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
     },
     {
@@ -339,10 +343,10 @@
     }
    ],
    "boyut": {
-    "a/ranza-tr-yatay.mp4": 18700026,
-    "a/ranza-tr-dikey.mp4": 20295644,
-    "a/ranza-en-yatay.mp4": 18662520,
-    "a/ranza-en-dikey.mp4": 20203609,
+    "a/ranza-tr-yatay.mp4": 20653772,
+    "a/ranza-tr-dikey.mp4": 21365068,
+    "a/ranza-en-yatay.mp4": 20587430,
+    "a/ranza-en-dikey.mp4": 21350678,
     "a/ranza-montaj-kilavuzu.pdf": 5138659,
     "a/bunk-bed-assembly-guide.pdf": 5073599,
     "b/ranza-kilavuz-baski-tr.pdf": 5150481,
