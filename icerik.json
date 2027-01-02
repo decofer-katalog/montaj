@@ -476,6 +476,10 @@
    "notlar": [
     {
      "tarih": "2027-01-02",
+     "metin": "Videolar yenilendi: \"Kare delikler aynı yöne\" uyarısı, deliklerin öne baktığı açı ve daha büyük parçalar (yatay, dikey, Türkçe, İngilizce)."
+    },
+    {
+     "tarih": "2027-01-02",
      "metin": "Sitedeki WhatsApp düğmesi ve PDF kılavuzlardaki WhatsApp numarası 0232 479 01 10 oldu."
     },
     {
@@ -500,10 +504,10 @@
     }
    ],
    "boyut": {
-    "a/tek-kisilik-tr-yatay.mp4": 10599625,
-    "a/tek-kisilik-tr-dikey.mp4": 10881123,
-    "a/tek-kisilik-en-yatay.mp4": 10550335,
-    "a/tek-kisilik-en-dikey.mp4": 10817578,
+    "a/tek-kisilik-tr-yatay.mp4": 11227475,
+    "a/tek-kisilik-tr-dikey.mp4": 11272871,
+    "a/tek-kisilik-en-yatay.mp4": 11149592,
+    "a/tek-kisilik-en-dikey.mp4": 11206200,
     "a/tek-kisilik-montaj-kilavuzu.pdf": 2567444,
     "a/single-bed-assembly-guide.pdf": 2504999,
     "b/tek-kisilik-kilavuz-baski-tr.pdf": 2577184,
